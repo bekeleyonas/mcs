@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: #0A2140;
+    --color-deepblue: #1D2859;
+    --color-accent: #600000;
+    --color-success: #69A30E;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply max-w-6xl mx-auto px-4;
+  }
+  
+  /* Button styles with new colors */
+  .btn-primary {
+    @apply bg-primary-navy text-white px-6 py-3 rounded-lg font-semibold 
+           hover:bg-primary-deep transition-colors shadow-lg;
+  }
+  
+  .btn-accent {
+    @apply bg-primary-red text-white px-6 py-3 rounded-lg font-semibold 
+           hover:bg-red-800 transition-colors shadow-lg;
+  }
+  
+  .btn-success {
+    @apply bg-primary-green text-white px-6 py-3 rounded-lg font-semibold 
+           hover:bg-green-700 transition-colors shadow-lg;
+  }
+}
+
+@layer utilities {
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fadeIn {
+    animation: fadeIn 0.2s ease-out;
+  }
+
+  .animate-slideDown {
+    animation: slideDown 0.3s ease-out;
+  }
+  
+  /* Text colors */
+  .text-navy { color: #0A2140; }
+  .text-deepblue { color: #1D2859; }
+  .text-accent { color: #600000; }
+  .text-success { color: #69A30E; }
+  
+  /* Background colors */
+  .bg-navy { background-color: #0A2140; }
+  .bg-deepblue { background-color: #1D2859; }
+  .bg-accent { background-color: #600000; }
+  .bg-success { background-color: #69A30E; }
+}
+
+/* Custom styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #000000;
+}
