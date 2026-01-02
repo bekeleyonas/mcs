@@ -51,10 +51,10 @@ const Hero = () => {
   }, [products.length])
 
   return (
-    <section className="relative py-12 md:py-20 bg-white">
+    <section className="relative py-8 md:py-16 bg-white">
       <div className="container-site">
         {/* Simple title only */}
-        <div className="text-center mb-12">
+        <div className="text-center mb-8">
           <h1 className="text-4xl md:text-5xl font-bold text-navy">
             Latest IT Products
           </h1>
