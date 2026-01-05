@@ -1,30 +1,29 @@
 import React from 'react'
 import Header from './components/Header'
-import Hero from './components/Hero'
+import HeroMain from './components/HeroMain'
+import HeroServicesBar from './components/HeroServicesBar'
 import FeaturesShowcase from './components/FeaturesShowcase'
-import StatsBar from './components/StatsBar'
-import ServiceCards from './components/ServiceCards'
-import PerformanceStats from './components/PerformanceStats'
-import StatsSection from './components/StatsSection'
-import ServicePromises from './components/ServicePromises'
+import PowerOfX8 from './components/PowerOfX8'
+import IndustriesSection from './components/IndustriesSection'
+import DistributorsStats from './components/DistributorsStats'
+import Testimonials from './components/Testimonials'
+import Footer from './components/Footer'
 
 function App() {
   return (
     <div className="min-h-screen bg-white">
       <Header />
-      <Hero />
-      <FeaturesShowcase />
-      <StatsBar />
-      <ServiceCards />
-      <PerformanceStats />
-      <StatsSection />
-      <ServicePromises />
-      
-      <footer className="bg-gray-900 text-white py-8">
-        <div className="container-site text-center">
-          <p>Contact: +251 911 234 567</p>
-        </div>
-      </footer>
+      {/* Header is fixed h-24, so we need pt-24 to push content down */}
+      <div className="pt-24">
+        <HeroMain />
+        <HeroServicesBar />
+        <FeaturesShowcase />
+        <PowerOfX8 />
+        <IndustriesSection />
+        <DistributorsStats />
+        <Testimonials />
+        <Footer />
+      </div>
     </div>
   )
 }
